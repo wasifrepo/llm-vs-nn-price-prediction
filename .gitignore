@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.env
+results/**
+!results/compare/
+!results/compare/compare_summary.json
+!results/llm/
+!results/llm/fine_tuned_model.txt
+results_images/
+*.jsonl
+*.log

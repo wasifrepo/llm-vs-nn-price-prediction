@@ -1,0 +1,17 @@
+{
+  "dataset": "ed-donner/items_lite",
+  "llm": {
+    "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:personal:amazon-pricer:D5S0fWxY",
+    "train_size": 1000,
+    "val_size": 200,
+    "test_size": 500
+  },
+  "nn": {
+    "train_size": 10000,
+    "val_size": 1000,
+    "test_size": 500,
+    "hidden_size": 4096,
+    "num_layers": 10,
+    "n_features": 5000
+  }
+}
